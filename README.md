@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Angel Kohli! 👋
 
-<!--
-**Angelkohli/Angelkohli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+I'm a passionate Full-Stack Web Development student at Red River College, Winnipeg, with expertise in:
+- **Frontend:** React, JavaScript, HTML5, CSS3
+- **Backend:** Node.js, Java, PHP  
+- **Databases:** PostgreSQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
 
-Here are some ideas to get you started:
+## 📊 GitHub Stats
+![Angel's Github stats](https://github-readme-stats.vercel.app/api?username=Angelkohli&show_icons=true&theme=radical)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Let's Connect
+- LinkedIn: [Angel Kohli](https://www.linkedin.com/in/angel-kohli-8067bb373/)
+- Email: angel169236@gmail.com
+
+## 🎯 Currently
+- 🔭 Building full-stack projects with React & Node.js
+- 🌱 Learning TypeScript and Next.js
+- 👯 Seeking co-op opportunities for 2026
